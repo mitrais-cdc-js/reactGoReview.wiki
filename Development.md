@@ -18,4 +18,4 @@ Different with the backend, the frontend development is quite painful. As the sa
 It is quite difficult to add new service like `post` in the frontend beside the default `topic`. It is caused by general action like `CREATE_REQUEST` and `REQUEST_SUCCESS`.
 Some people mention [this issue](https://github.com/reactGo/reactGo/issues/527#issuecomment-248326291) too. 
 
-TBD
+Temporary Solution is modify `PreRenderMiddleware.js`, `client.jsx`, `server.jsx`, and another file. See [this commit](https://github.com/mitrais-cdc-js/reactGoReview/commit/5f83208b95a97b27b7988d8e4506633282d9ad41) to see the changes
