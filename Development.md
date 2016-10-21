@@ -15,4 +15,7 @@ I have done, created full CRUD API is piece of cake. Easy. In this case i create
 ## Frontend
 Different with the backend, the frontend development is quite painful. As the sample frontend code from this framework not help much especially when add new module.
 
+It is quite difficult to add new service like `post` in the frontend beside the default `topic`. It is caused by general action like `CREATE_REQUEST` and `REQUEST_SUCCESS`.
+Some people mention [this issue](https://github.com/reactGo/reactGo/issues/527#issuecomment-248326291) too. 
+
 TBD
